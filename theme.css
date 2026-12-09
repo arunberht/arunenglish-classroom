@@ -1,0 +1,138 @@
+
+/* =================================
+   ARUNSIRIKAN'S CLASSROOM
+   Magical Seasonal Theme System
+================================= */
+
+:root {
+  --theme-bg: #24143f;
+  --theme-card: rgba(58, 31, 83, 0.94);
+  --theme-primary: #5b347b;
+  --theme-gold: #e7c77e;
+  --theme-text: #fff4df;
+  --theme-muted: #e5d5f2;
+  --theme-glow: rgba(231, 199, 126, 0.35);
+}
+
+/* Magical Academy */
+html[data-theme="magical"] {
+  --theme-bg: #24143f;
+  --theme-card: rgba(58, 31, 83, 0.94);
+  --theme-primary: #5b347b;
+  --theme-gold: #e7c77e;
+  --theme-text: #fff4df;
+  --theme-muted: #e5d5f2;
+  --theme-glow: rgba(231, 199, 126, 0.35);
+}
+
+/* Christmas */
+html[data-theme="christmas"] {
+  --theme-bg: #102d2b;
+  --theme-card: rgba(20, 61, 54, 0.95);
+  --theme-primary: #1d5949;
+  --theme-gold: #e8c879;
+  --theme-text: #fff5e5;
+  --theme-muted: #e4eee5;
+  --theme-glow: rgba(232, 200, 121, 0.4);
+}
+
+/* Halloween */
+html[data-theme="halloween"] {
+  --theme-bg: #21152d;
+  --theme-card: rgba(54, 29, 59, 0.95);
+  --theme-primary: #713b70;
+  --theme-gold: #f5a04b;
+  --theme-text: #fff0df;
+  --theme-muted: #e9d5ef;
+  --theme-glow: rgba(245, 160, 75, 0.4);
+}
+
+/* Valentine */
+html[data-theme="valentine"] {
+  --theme-bg: #421d39;
+  --theme-card: rgba(91, 40, 73, 0.95);
+  --theme-primary: #a94f79;
+  --theme-gold: #ffd1dc;
+  --theme-text: #fff0f5;
+  --theme-muted: #f7dce8;
+  --theme-glow: rgba(255, 190, 215, 0.4);
+}
+
+/* Spring */
+html[data-theme="spring"] {
+  --theme-bg: #243d35;
+  --theme-card: rgba(42, 78, 62, 0.95);
+  --theme-primary: #527c5d;
+  --theme-gold: #e9d49a;
+  --theme-text: #fff8e9;
+  --theme-muted: #e3eedc;
+  --theme-glow: rgba(220, 230, 165, 0.4);
+}
+
+/* Theme Selector */
+.theme-selector {
+  position: relative;
+  display: inline-block;
+  z-index: 1000;
+}
+
+.theme-toggle {
+  background: var(--theme-card);
+  color: var(--theme-text);
+  border: 1px solid var(--theme-gold);
+  border-radius: 30px;
+  padding: 9px 16px;
+  font-size: 14px;
+  cursor: pointer;
+  box-shadow: 0 0 12px var(--theme-glow);
+}
+
+.theme-menu {
+  display: none;
+  position: absolute;
+  top: 115%;
+  right: 0;
+  min-width: 190px;
+  padding: 10px;
+  background: var(--theme-card);
+  border: 1px solid var(--theme-gold);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+.theme-menu.open {
+  display: block;
+}
+
+.theme-option {
+  display: block;
+  width: 100%;
+  padding: 10px 12px;
+  margin: 3px 0;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--theme-text);
+  text-align: left;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.theme-option:hover {
+  background: var(--theme-primary);
+}
+
+.theme-option.active {
+  outline: 1px solid var(--theme-gold);
+}
+
+.auto-theme {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 8px 4px;
+  color: var(--theme-muted);
+  font-size: 12px;
+  border-top: 1px solid var(--theme-gold);
+  margin-top: 8px;
+}
