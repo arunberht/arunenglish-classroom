@@ -110,3 +110,18 @@ function setupThemeSelector() {
 
 document.addEventListener("DOMContentLoaded", setupThemeSelector);
 
+/* ACTIVE NAVIGATION */
+document.addEventListener("DOMContentLoaded", () => {
+  const currentPage =
+    window.location.pathname.split("/").pop() || "index.html";
+
+  document.querySelectorAll("nav a[href]").forEach(link => {
+    const linkPage = link.getAttribute("href").split("#")[0];
+
+    if (linkPage === currentPage) {
+      link.classList.add("active");
+    }
+  });
+});
+
+
