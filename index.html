@@ -32,55 +32,69 @@ body {
 
 a { color:inherit; }
 
+
 .topbar {
-  min-height:78px;
-  padding:14px 6%;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:20px;
-  background:rgba(42,27,58,.97);
-  color:#fff7e9;
-  border-bottom:1px solid rgba(216,184,117,.7);
+  min-height: 78px;
+  padding: 14px 6%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  background: var(--theme-card);
+  color: var(--theme-text);
+  border-bottom: 1px solid var(--theme-gold);
+  box-shadow: 0 4px 20px var(--theme-glow);
+  transition: background 0.5s, color 0.5s, border-color 0.5s;
 }
 
+
+
 .brand {
-  font-family:'Cormorant Garamond',Georgia,serif;
-  font-size:clamp(20px,3vw,29px);
-  font-weight:700;
-  letter-spacing:1px;
-  white-space:nowrap;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(20px, 3vw, 29px);
+  font-weight: 700;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  color: var(--theme-text);
+  transition: color 0.5s;
 }
 
 .brand small {
-  display:block;
-  text-align:center;
-  font:10px Nunito,sans-serif;
-  letter-spacing:5px;
-  color:var(--gold);
+  display: block;
+  text-align: center;
+  font: 10px Nunito, sans-serif;
+  letter-spacing: 5px;
+  color: var(--theme-gold);
+  transition: color 0.5s;
 }
 
 .brand .crown {
-  color:var(--gold);
-  margin-right:8px;
+  color: var(--theme-gold);
+  margin-right: 8px;
+  transition: color 0.5s;
 }
 
 nav {
-  display:flex;
-  gap:clamp(12px,3vw,34px);
-  align-items:center;
-  flex-wrap:wrap;
+  display: flex;
+  gap: clamp(12px, 3vw, 34px);
+  align-items: center;
+  flex-wrap: wrap;
 }
 
 nav a {
-  text-decoration:none;
-  color:#fff8ee;
-  font-size:12px;
-  font-weight:900;
-  letter-spacing:1.3px;
+  text-decoration: none;
+  color: var(--theme-text);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1.3px;
+  transition: color 0.5s, text-shadow 0.5s;
 }
 
-nav a:hover { color:#f2d59b; }
+nav a:hover {
+  color: var(--theme-gold);
+  text-shadow: 0 0 12px var(--theme-glow);
+}
+
 
 .hero {
   min-height:600px;
