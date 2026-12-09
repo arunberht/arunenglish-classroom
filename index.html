@@ -114,16 +114,19 @@ nav a:hover {
   position:absolute;
   inset:0;
   z-index:-1;
-  background:
+
+background:
   linear-gradient(
     180deg,
     rgba(20, 10, 35, 0.10),
     rgba(20, 10, 35, 0.25)
   ),
-  url("7B2AF477-E791-4776-8BDE-62C742167A0C.png");
+  var(--theme-bg-image, url("7B2AF477-E791-4776-8BDE-62C742167A0C.png"));
+
 background-size: cover;
 background-position: center;
 background-repeat: no-repeat;
+
 }
 
 .hero-content {
