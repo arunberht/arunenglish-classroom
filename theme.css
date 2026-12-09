@@ -76,15 +76,36 @@ html[data-theme="spring"] {
   z-index: 1000;
 }
 
+
 .theme-toggle {
-  background: var(--theme-card);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
+  background: linear-gradient(135deg, #68418f, #382052);
   color: var(--theme-text);
   border: 1px solid var(--theme-gold);
   border-radius: 30px;
-  padding: 9px 16px;
-  font-size: 14px;
+  font-family: 'Nunito', sans-serif;
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1.2px;
+  white-space: nowrap;
   cursor: pointer;
   box-shadow: 0 0 12px var(--theme-glow);
+  transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+  box-shadow: 0 0 22px var(--theme-glow);
+  transform: translateY(-2px);
+}
+
+.theme-selector {
+  border-left: 1px solid var(--theme-gold);
+  padding-left: 22px;
+  margin-left: 4px;
 }
 
 .theme-menu {
