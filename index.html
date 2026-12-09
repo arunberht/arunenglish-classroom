@@ -112,6 +112,30 @@ nav a:hover {
   text-shadow: 0 0 12px var(--theme-glow);
 }
 
+/* ACTIVE NAVIGATION */
+nav a {
+  position: relative;
+  padding: 10px 0;
+}
+
+nav a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  width: 0;
+  height: 3px;
+  background: var(--theme-gold);
+  border-radius: 10px;
+  box-shadow: 0 0 10px var(--theme-glow);
+  transform: translateX(-50%);
+  transition: width 0.3s ease;
+}
+
+nav a.active::after {
+  width: 100%;
+}
+
 .hero {
   min-height:600px;
   position:relative;
