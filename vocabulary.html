@@ -140,6 +140,68 @@ footer {
     padding: 23px;
   }
 }
+  
+/* Magical Classroom Selection */
+.classroom-portal {
+  text-align: center;
+  margin: 35px 0;
+}
+
+.classroom-portal h2 {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--gold);
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.classroom-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 28px;
+}
+
+.classroom-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  width: 90%;
+  max-width: 360px;
+  padding: 22px;
+  border: 2px solid #d6ad63;
+  border-radius: 26px;
+  background: linear-gradient(145deg, #30194c, #5b377d);
+  box-shadow: 0 0 15px rgba(220, 180, 255, 0.3),
+              0 0 25px rgba(214, 173, 99, 0.2);
+  text-decoration: none;
+  color: var(--cream);
+  transition: .3s ease;
+}
+
+.classroom-card:hover {
+  transform: translateY(-6px);
+}
+
+.classroom-emblem {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+  border: 3px solid #e7c77e;
+  border-radius: 24px;
+  box-shadow: 0 0 18px rgba(231, 199, 126, 0.45);
+}
+
+.classroom-card h3 {
+  color: #f5d995;
+  margin: 14px 0 4px;
+}
+
+.classroom-card p {
+  color: #f5e8ff;
+  margin: 0;
+}
+
 </style>
 </head>
 
@@ -156,11 +218,42 @@ footer {
 
 <h2 class="section-title">✦ Explore the Word Library ✦</h2>
 
-<a class="card" href="game/flashcard-unit-2.html">
-  <h2>🃏 Flashcard Unit 2</h2>
-  <p>Discover new words and practice your vocabulary.</p>
-  <span class="play">START LEARNING ✦</span>
-</a>
+
+<div class="classroom-portal">
+  <h2>Choose Your Classroom ✨</h2>
+
+  <div class="classroom-cards">
+    <a href="#m3" class="classroom-card">
+      <img src="m3-royal-castle.PNG"
+           alt="M.3 Royal Castle"
+           class="classroom-emblem">
+      <h3>M.3 Royal Castle</h3>
+    </a>
+
+    <a href="#m4" class="classroom-card">
+      <img src="m4-crystal-hall.PNG"
+           alt="M.4 Crystal Hall"
+           class="classroom-emblem">
+      <h3>M.4 Crystal Hall</h3>
+    </a>
+  </div>
+</div>
+
+<section id="m3" class="classroom-portal">
+  <h2>M.3 Vocabulary ✨</h2>
+  <p>New vocabulary and activities are coming soon!</p>
+</section>
+
+<section id="m4" class="classroom-portal">
+  <h2>M.4 Vocabulary ✨</h2>
+
+  <a class="card" href="game/flashcard-unit-2.html">
+    <h2>📚 Flashcard Unit 2</h2>
+    <p>Discover new words and practice your vocabulary.</p>
+    <span class="play">START LEARNING ✦</span>
+  </a>
+</section>
+
 
 <footer>
   ✧ Every new word opens a new world. ✧
