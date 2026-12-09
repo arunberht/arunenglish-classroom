@@ -33,46 +33,50 @@ body {
 a { color:inherit; }
 
 
+
 .topbar {
-  min-height: 78px;
-  padding: 14px 6%;
+  min-height: 88px;
+  padding: 12px 4%;
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 20px;
-  background: var(--theme-card);
+  gap: 28px;
+  background: var(--theme-bg);
   color: var(--theme-text);
   border-bottom: 1px solid var(--theme-gold);
-  box-shadow: 0 4px 20px var(--theme-glow);
-  transition: background 0.5s, color 0.5s, border-color 0.5s;
+  box-shadow: 0 4px 24px var(--theme-glow);
+  position: relative;
+  z-index: 20;
+  transition: all 0.4s ease;
 }
 
 
-
 .brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
   font-family: 'Cormorant Garamond', Georgia, serif;
-  font-size: clamp(20px, 3vw, 29px);
+  font-size: clamp(22px, 2.5vw, 30px);
   font-weight: 700;
   letter-spacing: 1px;
   white-space: nowrap;
   color: var(--theme-text);
-  transition: color 0.5s;
 }
 
 .brand small {
   display: block;
   text-align: center;
-  font: 10px Nunito, sans-serif;
+  font-family: 'Nunito', sans-serif;
+  font-size: 10px;
   letter-spacing: 5px;
   color: var(--theme-gold);
-  transition: color 0.5s;
 }
 
 .brand .crown {
+  font-size: 34px;
   color: var(--theme-gold);
-  margin-right: 8px;
-  transition: color 0.5s;
 }
+
 
 nav {
   display: flex;
