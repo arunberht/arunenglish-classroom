@@ -181,3 +181,22 @@ header.topbar .theme-option.active {
   background: var(--theme-primary);
   color: var(--theme-gold);
 }
+
+/* Seasonal Background Images */
+
+html[data-theme="christmas"] {
+  --theme-bg-image: url("christmas-edition.png");
+}
+
+html[data-theme="halloween"] {
+  --theme-bg-image: url("halloween-edition.png");
+}
+
+html[data-theme="valentine"] {
+  --theme-bg-image: url("valentine-edition.png");
+}
+
+html[data-theme="spring"] {
+  --theme-bg-image: url("spring-edition.png");
+}
+
