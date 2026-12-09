@@ -136,3 +136,48 @@ html[data-theme="spring"] {
   border-top: 1px solid var(--theme-gold);
   margin-top: 8px;
 }
+
+/* =================================
+   SEASONAL NAVIGATION BAR
+================================= */
+
+header.topbar {
+  background: var(--theme-bg);
+  color: var(--theme-text);
+  border-bottom: 1px solid var(--theme-gold);
+  box-shadow: 0 4px 18px var(--theme-glow);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+header.topbar nav > a {
+  color: var(--theme-text);
+  transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+header.topbar nav > a:hover {
+  color: var(--theme-gold);
+  text-shadow: 0 0 12px var(--theme-glow);
+}
+
+header.topbar .theme-toggle {
+  background: var(--theme-primary);
+  color: var(--theme-text);
+  border: 1px solid var(--theme-gold);
+  box-shadow: 0 0 12px var(--theme-glow);
+}
+
+header.topbar .theme-menu {
+  background: var(--theme-card);
+  border: 1px solid var(--theme-gold);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+}
+
+header.topbar .theme-option {
+  color: var(--theme-text);
+}
+
+header.topbar .theme-option:hover,
+header.topbar .theme-option.active {
+  background: var(--theme-primary);
+  color: var(--theme-gold);
+}
