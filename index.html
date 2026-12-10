@@ -492,7 +492,8 @@ body {
   z-index: 1;
 }
 
-/* ROYAL GOLD ORNAMENT */
+/* ROYAL ORNAMENT - LEFT & RIGHT */
+
 .classroom-line {
   position: relative;
   display: inline-block;
@@ -505,24 +506,59 @@ body {
   z-index: 2;
 }
 
-.royal-ornament {
+.ornament-side {
   position: absolute;
-  width: min(92vw, 760px);
-  height: auto;
-  max-width: none;
-  left: 50%;
   top: 50%;
-  transform: translate(-50%, -50%);
+  width: 180px;
+  height: 100px;
+  overflow: hidden;
   z-index: 1;
   pointer-events: none;
+  transform: translateY(-50%);
+}
+
+.ornament-side img {
+  position: absolute;
+  width: 360px;
+  height: 100px;
+  max-width: none;
+  top: 0;
+}
+
+.ornament-side.left {
+  right: 100%;
+  margin-right: 5px;
+}
+
+.ornament-side.left img {
+  right: 0;
+  object-fit: cover;
+  object-position: left center;
+}
+
+.ornament-side.right {
+  left: 100%;
+  margin-left: 5px;
+}
+
+.ornament-side.right img {
+  left: 0;
+  transform: scaleX(-1);
+  object-fit: cover;
+  object-position: left center;
 }
 
 @media (max-width: 700px) {
-  .royal-ornament {
-    width: 115vw;
+  .ornament-side {
+    width: 55px;
+    height: 55px;
+  }
+
+  .ornament-side img {
+    width: 110px;
+    height: 55px;
   }
 }
-
 
 </style>
 </head>
@@ -579,14 +615,17 @@ body {
     <!-- Academy Title -->
    <h1 class="hero-title">
   ARUNSIRIKAN'S<br>
-  <span class="classroom-line">
-    <img
-      src="royal-gold-ornament.png"
-      class="royal-ornament"
-      alt=""
-    >
-    <span class="classroom-text">CLASSROOM</span>
+ <span class="classroom-line">
+  <span class="ornament-side left">
+    <img src="royal-gold-ornament.png" alt="">
   </span>
+
+  <span class="classroom-text">CLASSROOM</span>
+
+  <span class="ornament-side right">
+    <img src="royal-gold-ornament.png" alt="">
+  </span>
+</span>
 </h1>
 
     <!-- Golden Ribbon -->
