@@ -486,12 +486,41 @@ body {
   filter: drop-shadow(0 0 12px rgba(255, 215, 140, .8));
 }
 
-
-
 .hero-title {
   position: relative;
   display: inline-block;
   z-index: 1;
+}
+
+/* ROYAL GOLD ORNAMENT */
+.classroom-line {
+  position: relative;
+  display: inline-block;
+  white-space: nowrap;
+  isolation: isolate;
+}
+
+.classroom-text {
+  position: relative;
+  z-index: 2;
+}
+
+.royal-ornament {
+  position: absolute;
+  width: min(92vw, 760px);
+  height: auto;
+  max-width: none;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+@media (max-width: 700px) {
+  .royal-ornament {
+    width: 115vw;
+  }
 }
 
 
@@ -548,10 +577,17 @@ body {
     >
 
     <!-- Academy Title -->
-    <h1 class="hero-title">
-      ARUNSIRIKAN'S<br>
-      CLASSROOM
-    </h1>
+   <h1 class="hero-title">
+  ARUNSIRIKAN'S<br>
+  <span class="classroom-line">
+    <img
+      src="royal-gold-ornament.png"
+      class="royal-ornament"
+      alt=""
+    >
+    <span class="classroom-text">CLASSROOM</span>
+  </span>
+</h1>
 
     <!-- Golden Ribbon -->
     <div class="academy-ribbon">
