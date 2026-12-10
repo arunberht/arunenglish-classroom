@@ -485,6 +485,33 @@ body {
   margin: 0 auto 15px;
   filter: drop-shadow(0 0 12px rgba(255, 215, 140, .8));
 }
+/* GOLDEN ORNAMENTS AROUND ACADEMY TITLE */
+.hero-title {
+  position: relative;
+  display: inline-block;
+}
+
+.hero-title::before,
+.hero-title::after {
+  content: "❧";
+  position: absolute;
+  top: 50%;
+  color: #e7c88c;
+  font-size: clamp(35px, 5vw, 65px);
+  text-shadow: 0 0 12px rgba(231, 200, 140, .7);
+  transform: translateY(-50%);
+}
+
+.hero-title::before {
+  right: 100%;
+  margin-right: 18px;
+}
+
+.hero-title::after {
+  left: 100%;
+  margin-left: 18px;
+  transform: translateY(-50%) scaleX(-1);
+}  
 </style>
 </head>
 
