@@ -86,8 +86,6 @@ a { color:inherit; }
 }
 
 
-
-
 nav {
   display: flex;
   align-items: center;
@@ -190,22 +188,27 @@ background-repeat: no-repeat;
 }
 
 h1 {
-  font:600 clamp(42px,7vw,82px)/.92 'Cormorant Garamond',Georgia,serif;
-  letter-spacing:1px;
-  margin:18px 0;
-  color:#fff2d7;
+  font: 600 clamp(42px,7vw,82px)/.92 'Cormorant Garamond',Georgia,serif;
+  letter-spacing: 2px;
+  margin: 22px 0;
+  color: #f8dfaa;
+  text-shadow:
+    0 2px 5px rgba(20,10,35,.8),
+    0 0 18px rgba(231,200,140,.45);
 }
 
-.subtitle {
-  display:inline-block;
-  margin:4px 0 15px;
-  padding:9px 25px;
-  border:1px solid #e7c88c;
-  border-radius:50px;
-  background:rgba(255,237,222,.88);
-  color:#4b315f;
-  font:700 clamp(16px,2.4vw,22px) 'Cormorant Garamond',Georgia,serif;
-  text-shadow:none;
+.subtitle,
+.academy-ribbon {
+  display: inline-block;
+  margin: 8px 0 18px;
+  padding: 10px 30px;
+  border: 1px solid #e7c88c;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #f8e8c5, #d8b675, #f8e8c5);
+  color: #38234d;
+  font: 700 clamp(15px,2.2vw,21px) 'Cormorant Garamond',Georgia,serif;
+  text-shadow: none;
+  box-shadow: 0 3px 15px rgba(0,0,0,.25);
 }
 
 .hero p {
@@ -214,22 +217,32 @@ h1 {
 }
 
 .cta {
-  display:inline-block;
-  text-decoration:none;
-  padding:13px 30px;
-  border-radius:50px;
-  color:#fff8ef;
-  background:linear-gradient(135deg,#9b75b4,#63477e);
-  border:1px solid #f0d393;
-  box-shadow:0 5px 22px #2c1b4670;
-  font:800 12px Nunito,sans-serif;
-  letter-spacing:1px;
-  text-shadow:none;
+  display: inline-block;
+  text-decoration: none;
+  padding: 15px 36px;
+  border-radius: 50px;
+  color: #38234d;
+  background: linear-gradient(
+    135deg,
+    #fff0c9,
+    #d9b56f,
+    #f8e5b0
+  );
+  border: 1px solid #fff0c9;
+  box-shadow:
+    0 5px 22px rgba(20,10,35,.45),
+    0 0 18px rgba(231,200,140,.35);
+  font: 900 12px Nunito,sans-serif;
+  letter-spacing: 1.8px;
+  text-shadow: none;
+  transition: all .3s ease;
 }
 
 .cta:hover {
-  transform:translateY(-2px);
-  filter:brightness(1.08);
+  transform: translateY(-3px);
+  box-shadow:
+    0 8px 28px rgba(20,10,35,.5),
+    0 0 25px rgba(255,220,150,.65);
 }
 
 .resources {
@@ -465,7 +478,13 @@ body {
     text-shadow: 0 0 15px #fff1bd;
   }
 }
-
+.hero-castle-logo {
+  width: 110px;
+  height: auto;
+  display: block;
+  margin: 0 auto 15px;
+  filter: drop-shadow(0 0 12px rgba(255, 215, 140, .8));
+}
 </style>
 </head>
 
@@ -507,26 +526,41 @@ body {
 
 <main>
 
+
 <section class="hero">
   <div class="hero-content">
-    <div class="crown-mark">♛</div>
-    <div class="kicker">WELCOME, DEAR LEARNER</div>
 
-    <h1>
-      ARUNSIRIKAN'S<br>CLASSROOM
+    <!-- Golden Castle Logo -->
+    <img
+      src="castle-logo.png"
+      alt="Golden Magical Castle"
+      class="hero-castle-logo"
+    >
+
+    <!-- Academy Title -->
+    <h1 class="hero-title">
+      ARUNSIRIKAN'S<br>
+      CLASSROOM
     </h1>
 
-    <div class="subtitle">
-      The Enchanted English Academy
+    <!-- Golden Ribbon -->
+    <div class="academy-ribbon">
+      The School of English Witchcraft &amp; Wizardry
     </div>
 
-    <p>Where every lesson begins with a little magic. ✦</p>
+    <!-- Tagline -->
+    <p class="hero-tagline">
+      Where English Becomes Magic.
+    </p>
 
+    <!-- Enter Button -->
     <a class="cta" href="games.html">
-      LET'S EXPLORE ❯
+      ENTER THE ACADEMY ✦
     </a>
+
   </div>
 </section>
+
 
 <section class="resources">
   <h2 class="section-heading">
